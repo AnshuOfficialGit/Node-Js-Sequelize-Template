@@ -38,7 +38,7 @@ moment – Date/time utilities
 
 Clone the repository
 
-git clone https://github.com/AnshuOfficialGit/user-management-api.git
+git clone https://github.com/AnshuOfficialGit/Node-Js-Sequelize-Template
 cd user-management-api
 
 Install dependencies
